@@ -254,7 +254,7 @@ I do not typically write recommendation letters for students in this class – e
 | 22 | 24 Nov | [Python: Modules, Biopython][22s] | Biopython |  |
 | — | 26 Nov | No Class – Thanksgiving Holiday |  |  |
 | 23 | 01 Dec | [Python: Modules, Biopython 2][23s]|  Biopython |  |
-| 24 | 03 Dec | Python: Modules, Biopython 3 |  | Homework 10 - Bonus |
+| 24 | 03 Dec | [Python: Modules, Biopython 3][24s] |  | Homework 10 - Bonus |
 | — | 10 Dec | ***FINAL EXAM, 10:00 AM – 12:00 PM. On paper.*** |  |  |
 
 [00s]: https://www.dropbox.com/scl/fi/r03cnf78ksswit0auu0n4/00-intro-os-and-filesystems.pdf?rlkey=ti38hx93i2ozlgqob75z5gw9f&st=i7w5kj1k&dl=0
@@ -272,6 +272,7 @@ I do not typically write recommendation letters for students in this class – e
 [21s]: https://www.dropbox.com/scl/fi/eg811ftd2z2usdsmzs3dz/21-python-kitchen-sink.pdf?rlkey=w8ymp1v16ui7vpjf6ejw1cwge&st=v0dx8nio&dl=0
 [22s]: https://www.dropbox.com/scl/fi/7f5ll9anpbd0m4mpd24t2/22-python-biopython-1.pdf?rlkey=u456dnystfz5wolxelcj3m9qj&st=4jq3q9rt&dl=0
 [23s]: https://www.dropbox.com/scl/fi/76c1aw2lms0r6ysubpru8/23-python-biopython-2.pdf?rlkey=fuply2ob30dkfmfzufhkswbv8&st=uczk5sh9&dl=0
+[24s]: https://www.dropbox.com/scl/fi/fluakso8xxuaga71qia81/24-python-biopython-3.pdf?rlkey=0xc4mebfg71x3zzlhywu4f02l&st=2rbf11fz&dl=0
 
 [11r1]: https://www.greenteapress.com/thinkpython2/html/thinkpython2002.html
 [11r2]: https://www.greenteapress.com/thinkpython2/html/thinkpython2003.html
